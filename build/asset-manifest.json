@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a50e7eef.css",
+    "main.js": "/static/js/main.47207cf1.js",
+    "static/media/twitter-2.png": "/static/media/twitter-2.c497d9b96383fd56ab0f.png",
+    "static/media/linkedIn-2.png": "/static/media/linkedIn-2.19e786c201379abe935f.png",
+    "static/media/ExtensryNBg.png": "/static/media/ExtensryNBg.63c90c561d17e28bdd18.png",
+    "index.html": "/index.html",
+    "main.a50e7eef.css.map": "/static/css/main.a50e7eef.css.map",
+    "main.47207cf1.js.map": "/static/js/main.47207cf1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a50e7eef.css",
+    "static/js/main.47207cf1.js"
+  ]
+}
