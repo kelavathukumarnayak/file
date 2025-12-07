@@ -21,7 +21,7 @@ export const Home = () => {
       </div>
 
       <div className="user-name-continer">
-        <h1 className="heading-1 main-heading">Hello what's your name</h1>
+        <h1 className="heading-1 main-heading">Hello what's your name?</h1>
 
         <input
   value={name}
